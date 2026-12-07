@@ -252,6 +252,11 @@ jobs:
           # Record deployed commit SHA for incremental builds
           echo "${{ github.sha }}" > _site/.deployed-sha
 
+      - name: Apply redirect pages
+        run: |
+          python3 bin/redirects.py check
+          python3 bin/redirects.py apply _site
+
       - name: Publish to GitHub Pages
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:

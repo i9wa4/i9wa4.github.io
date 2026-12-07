@@ -4,6 +4,11 @@ toc: false
 description: ""
 ---
 
+**このサイトは [https://daikimawatari.formforth.com/](https://daikimawatari.formforth.com/) に移転しました。**
+
+**This site has moved to [https://daikimawatari.formforth.com/](https://daikimawatari.formforth.com/).**
+Old article, slide and resume URLs here redirect to the new site.
+
 - [Feed](https://i9wa4.github.io/feed.html)
 - [Resume](https://i9wa4.github.io/en/resume/)
 - [GitHub](https://github.com/i9wa4)

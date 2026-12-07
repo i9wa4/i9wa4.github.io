@@ -1,0 +1,140 @@
+# Redirects from this site to the new site.
+# Columns: kind, old_path (file path on this site), new_path (path on the new site).
+# Edit this file, then run: python3 bin/redirects.py gen
+@origin	https://daikimawatari.formforth.com
+
+# block: Articles (ja and en)
+post-ja	blog/2024-01-01-init.html	/articles/2024-01-01-init/
+post-ja	blog/2024-01-02-jelyll-adjust.html	/articles/2024-01-02-jelyll-adjust/
+post-ja	blog/2024-01-02-vim-plugin-mnh.html	/articles/2024-01-02-vim-plugin-mnh/
+post-ja	blog/2024-01-27-setup-efm-langserver.html	/articles/2024-01-27-setup-efm-langserver/
+post-ja	blog/2024-03-25-setup-wsl2.html	/articles/2024-03-25-setup-wsl2/
+post-ja	blog/2024-03-26-setup-ds100knock.html	/articles/2024-03-26-setup-ds100knock/
+post-ja	blog/2024-05-04-get-git-branch-name.vim.html	/articles/2024-05-04-get-git-branch-name-vim/
+post-ja	blog/2024-05-05-deploy-quarto.html	/articles/2024-05-05-deploy-quarto/
+post-ja	blog/2024-06-17-purchased-gadgets.html	/articles/2024-06-17-purchased-gadgets/
+post-ja	blog/2024-06-17-setup-mac.html	/articles/2024-06-17-setup-mac/
+post-ja	blog/2024-06-28-systemd-user.html	/articles/2024-06-28-systemd-user/
+post-ja	blog/2024-07-15-technical-tips.html	/articles/2024-07-15-technical-tips/
+post-ja	blog/2024-07-20-aigis-note.html	/articles/2024-07-20-aigis-note/
+post-ja	blog/2024-07-20-minecraft-note.html	/articles/2024-07-20-minecraft-note/
+post-ja	blog/2024-08-25-publishing-github-pages-with-quarto.html	/articles/2024-08-25-publishing-github-pages-with-quarto/
+post-ja	blog/2024-09-08-quarto-dataframe-preview-test.html	/articles/2024-09-08-quarto-dataframe-preview-test/
+post-ja	blog/2024-09-22-vim-plugin-idea.html	/articles/2024-09-22-vim-plugin-idea/
+post-ja	blog/2024-10-25-s-i9wa4-umachan-g.html	/articles/2024-10-25-s-i9wa4-umachan-g/
+post-ja	blog/2024-10-25-thinking-of-my-career.html	/articles/2024-10-25-thinking-of-my-career/
+post-ja	blog/2024-11-12-use-nektos-act.html	/articles/2024-11-12-use-nektos-act/
+post-ja	blog/2024-11-20-manage-zenn-with-github.html	/articles/2024-11-20-manage-zenn-with-github/
+post-ja	blog/2024-12-02-vim-neovim-environment-for-dbt.html	/articles/2024-12-02-vim-neovim-environment-for-dbt/
+post-ja	blog/2024-12-05-setup-snowsql-mac.html	/articles/2024-12-05-setup-snowsql-mac/
+post-ja	blog/2024-12-07-configure-onedrive.html	/articles/2024-12-07-configure-onedrive/
+post-ja	blog/2024-12-07-inline-r-code-in-yaml.html	/articles/2024-12-07-inline-r-code-in-yaml/
+post-ja	blog/2024-12-23-my-first-dashboard-building.html	/articles/2024-12-23-my-first-dashboard-building/
+post-ja	blog/2025-01-31-get-instagram-api-access-token.html	/articles/2025-01-31-get-instagram-api-access-token/
+post-ja	blog/2025-02-20-vim-plugin-idea.html	/articles/2025-02-20-vim-plugin-idea/
+post-ja	blog/2025-02-21-plain-sql.html	/articles/2025-02-21-plain-sql/
+post-ja	blog/2025-03-28-display-notion-relation-property.html	/articles/2025-03-28-display-notion-relation-property/
+post-ja	blog/2025-04-01-try-aider.html	/articles/2025-04-01-try-aider/
+post-ja	blog/2025-04-02-looking-back-on-2024.html	/articles/2025-04-02-looking-back-on-2024/
+post-ja	blog/2025-04-05-weekly-report-by-devin.html	/articles/2025-04-05-weekly-report-by-devin/
+post-ja	blog/2025-04-05-weekly-report-prompt-for-devin.html	/articles/2025-04-05-weekly-report-prompt-for-devin/
+post-ja	blog/2025-04-07-bookmarks.html	/articles/2025-04-07-bookmarks/
+post-ja	blog/2025-04-10-paid-for-gemini-api.html	/articles/2025-04-10-paid-for-gemini-api/
+post-ja	blog/2025-04-11-mcp-hands-on.html	/articles/2025-04-11-mcp-hands-on/
+post-ja	blog/2025-04-16-issue-with-python-libraries.html	/articles/2025-04-16-issue-with-python-libraries/
+post-ja	blog/2025-04-20-lefthook.html	/articles/2025-04-20-lefthook/
+post-ja	blog/2025-04-29-mcp-databricks-server-service-principal.html	/articles/2025-04-29-mcp-databricks-server-service-principal/
+post-ja	blog/2025-05-04-tmux-zsh-git-status.html	/articles/2025-05-04-tmux-zsh-git-status/
+post-ja	blog/2025-05-06-editorconfig-vim.html	/articles/2025-05-06-editorconfig-vim/
+post-ja	blog/2025-05-06-python-venv.html	/articles/2025-05-06-python-venv/
+post-ja	blog/2025-05-06-quarto-slides.html	/articles/2025-05-06-quarto-slides/
+post-ja	blog/2025-05-10-bash-zsh-edit-and-execute-command.html	/articles/2025-05-10-bash-zsh-edit-and-execute-command/
+post-ja	blog/2025-05-12-hands-on-lambda-ecr.html	/articles/2025-05-12-hands-on-lambda-ecr/
+post-ja	blog/2025-05-21-databricks-dashboard-github-operation.html	/articles/2025-05-21-databricks-dashboard-github-operation/
+post-ja	blog/2025-06-04-use-cmdbang-to-disable-lsp-formatting-on-save.html	/articles/2025-06-04-use-cmdbang-to-disable-lsp-formatting-on-save/
+post-ja	blog/2025-06-08-create-uv-venv-with-poetry-pyproject-toml.html	/articles/2025-06-08-create-uv-venv-with-poetry-pyproject-toml/
+post-ja	blog/2025-06-10-install-global-python-with-uv.html	/articles/2025-06-10-install-global-python-with-uv/
+post-ja	blog/2025-06-15-dbt-bigquery-auth.html	/articles/2025-06-15-dbt-bigquery-auth/
+post-ja	blog/2025-06-20-vim-plugin-for-tmux-claude-code.html	/articles/2025-06-20-vim-plugin-for-tmux-claude-code/
+post-ja	blog/2025-07-14-my-first-vim-contribution.html	/articles/2025-07-14-my-first-vim-contribution/
+post-ja	blog/2025-07-14-optimize-your-teminal-for-claude-code.html	/articles/2025-07-14-optimize-your-teminal-for-claude-code/
+post-ja	blog/2025-07-28-article1-devcontainer.html	/articles/2025-07-28-article1-devcontainer/
+post-ja	blog/2025-07-28-article2-python-env.html	/articles/2025-07-28-article2-python-env/
+post-ja	blog/2025-07-28-article3-databricks-connect.html	/articles/2025-07-28-article3-databricks-connect/
+post-ja	blog/2025-08-23-diary.html	/articles/2025-08-23-diary/
+post-ja	blog/2025-09-02-activity.html	/articles/2025-09-02-activity/
+post-ja	blog/2025-09-14-codex-cli-config-management.html	/articles/2025-09-14-codex-cli-config-management/
+post-ja	blog/2025-09-28-bigquery-dbt-incremental-intro.html	/articles/2025-09-28-bigquery-dbt-incremental-intro/
+post-ja	blog/2025-11-19-vim-tmux-orchestrating-ai-coding-agents.html	/articles/2025-11-19-vim-tmux-orchestrating-ai-coding-agents/
+post-ja	blog/2025-11-23-github-activity-2025-review.html	/articles/2025-11-23-github-activity-2025-review/
+post-ja	blog/2025-12-14-alacritty-tmux-theme-opacity.html	/articles/2025-12-14-alacritty-tmux-theme-opacity/
+post-ja	blog/2025-12-15-activity.html	/articles/2025-12-15-activity/
+post-ja	blog/2025-12-15-uv-quarto-intro.html	/articles/2025-12-15-uv-quarto-intro/
+post-ja	blog/2025-12-28-setup-jupyterlab-with-mise-uv.html	/articles/2025-12-28-setup-jupyterlab-with-mise-uv/
+post-ja	blog/2025-12-31-year-in-review.html	/articles/2025-12-31-year-in-review/
+post-ja	blog/2026-01-06-mise-pre-commit.html	/articles/2026-01-06-mise-pre-commit/
+post-ja	blog/2026-01-08-why-dotfiles-still-matters-to-me.html	/articles/2026-01-08-why-dotfiles-still-matters-to-me/
+post-ja	blog/2026-03-14-lazygit-commit-message.html	/articles/2026-03-14-lazygit-commit-message/
+post-ja	blog/2026-03-15-agent-config-ssot-nix.html	/articles/2026-03-15-agent-config-ssot-nix/
+post-ja	blog/2026-03-17-makefile-task-runner.html	/articles/2026-03-17-makefile-task-runner/
+post-ja	blog/2026-03-21-claude-codex-info-gathering.html	/articles/2026-03-21-claude-codex-info-gathering/
+post-ja	blog/2026-03-22-mkmd-mktemp-wrapper-for-ai-agents.html	/articles/2026-03-22-mkmd-mktemp-wrapper-for-ai-agents/
+post-ja	blog/2026-04-30-type-emoji-everywhere-with-skk.html	/articles/2026-04-30-type-emoji-everywhere-with-skk/
+post-ja	blog/2026-05-10-vim-window-resize-repeat.html	/articles/2026-05-10-vim-window-resize-repeat/
+post-en	en/blog/2026-01-08-why-i-still-grow-my-dotfiles.html	/articles/en/2026-01-08-why-i-still-grow-my-dotfiles/
+post-en	en/blog/2026-03-22-mkmd-mktemp-wrapper-for-ai-agents.html	/articles/en/2026-03-22-mkmd-mktemp-wrapper-for-ai-agents/
+post-en	en/blog/2026-05-15-lazygit-commit-messages-with-codex-exec.html	/articles/en/2026-05-15-lazygit-commit-messages-with-codex-exec/
+
+# block: Listing pages
+blog-index	blog/index.html	/articles/
+blog-index-en	en/blog/index.html	/articles/
+slides-index	slides/index.html	/slides/
+
+# block: Slide decks
+slide	slides/2023-12-16-sapporo.vim.html	/slides/2023-12-16-sapporo-vim/
+slide	slides/2024-02-04-sapporo.vim.html	/slides/2024-02-04-sapporo-vim/
+slide	slides/2025-05-22-midas-cursor-tips.html	/slides/2025-05-22-midas-cursor-tips/
+slide	slides/2025-06-03-self-introduction-1page.html	/slides/2025-06-03-self-introduction-1page/
+slide	slides/2025-08-08-midas-ai.html	/slides/2025-08-08-midas-ai/
+slide	slides/2025-11-07-tamesare-data-sapporo-opening.html	/slides/2025-11-07-tamesare-data-sapporo-opening/
+slide	slides/2025-11-07-tamesare-data-sapporo-uma-chan.html	/slides/2025-11-07-tamesare-data-sapporo-uma-chan/
+slide	slides/2026-02-13-databricks-cfp-demo.html	/slides/2026-02-13-databricks-cfp-demo/
+slide	slides/2026-03-05-multi-agent-orchestration.html	/slides/2026-03-05-multi-agent-orchestration/
+slide	slides/2026-03-06-kenro-py.html	/slides/2026-03-06-kenro-py/
+slide	slides/2026-05-28-codex-cli-agent-skills.html	/slides/2026-05-28-codex-cli-agent-skills/
+slide	slides/2026-06-30-context-design-harness.html	/slides/2026-06-30-context-design-harness/
+slide	slides/2026-09-15-claude-code-databricks.html	/slides/2026-09-15-claude-code-databricks/
+slide	slides/2026-10-15-terminal-night-3-tmux.html	/slides/2026-10-15-terminal-night-3-tmux/
+slide	slides/2026-11-04-entaar-meetup-postman.html	/slides/2026-11-04-entaar-meetup-postman/
+
+# block: Resume pages: retarget only this block if the resume URLs change
+resume-en	en/resume/index.html	/en/resume/
+resume-sub	resume/01-okuma.html	/resume/01-okuma/
+resume-sub	resume/02-sld.html	/resume/02-sld/
+resume-sub	resume/03-cnsh.html	/resume/03-cnsh/
+resume-sub	resume/04-hacomono.html	/resume/04-hacomono/
+resume-sub	resume/05-genda.html	/resume/05-genda/
+resume-sub	resume/07-pivot.html	/resume/07-pivot/
+resume	resume/index.html	/resume/
+
+# block: Taken down on purpose: no redirect page, these fall through to the 404 page
+removed	blog/2026-06-04-claude-sonnet-200k-context-tmux-a2a-postman.html	-
+removed	blog/2026-07-14-company-inside-personal-computer.html	-
+removed	blog/2026-07-14-tmux-survives-visible-form-disappears.html	-
+removed	blog/2026-07-14-two-state-machines-for-agent-work.html	-
+removed	blog/2026-07-14-why-multi-agent.html	-
+removed	blog/2026-07-21-agent-org-graph-in-tmux.html	-
+removed	blog/2026-07-31-iteration-clarifies-what-matters.html	-
+removed	en/blog/2026-05-17-repeatable-tmux-workspaces-for-ai-agents.html	-
+removed	en/blog/2026-05-17-tmux-a2a-postman-markdown-mail-for-ai-agent-teams.html	-
+removed	en/blog/2026-05-26-agent-skills-reusable-operating-knowledge.html	-
+removed	en/blog/2026-06-02-claude-sonnet-200k-context-tmux-a2a-postman.html	-
+removed	en/blog/2026-06-09-databricks-developer-workflows-auth-boundaries.html	-
+removed	en/blog/2026-07-03-from-prompt-engineering-to-loop-engineering.html	-
+removed	en/blog/2026-07-14-company-inside-personal-computer.html	-
+removed	en/blog/2026-07-14-tmux-survives-visible-form-disappears.html	-
+removed	en/blog/2026-07-14-two-state-machines-for-agent-work.html	-
+removed	en/blog/2026-07-14-why-multi-agent.html	-
+removed	en/blog/2026-07-17-terminal-centric-macbook-only-work.html	-
+removed	en/blog/2026-07-21-agent-org-graph-in-tmux.html	-
+removed	en/blog/2026-07-30-iteration-clarifies-what-matters.html	-
