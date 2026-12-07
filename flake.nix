@@ -93,29 +93,14 @@
             programs = {
               # Nix
               nixfmt.enable = true;
-              # Shell
-              shfmt = {
-                enable = true;
-                indent_size = 2;
-              };
               # Python
               ruff = {
                 enable = true;
                 format = true;
               };
-              # Lua
-              stylua.enable = true;
             };
             settings = {
               formatter = {
-                stylua.options = [
-                  "--column-width=120"
-                  "--line-endings=Unix"
-                  "--indent-type=Spaces"
-                  "--indent-width=2"
-                  "--quote-style=AutoPreferDouble"
-                  "--call-parentheses=Always"
-                ];
                 # Markdown
                 rumdl = {
                   command = "${pkgs.rumdl}/bin/rumdl";
@@ -125,12 +110,6 @@
                     "${rumdlConfig}"
                   ];
                   includes = [ "*.md" ];
-                };
-                # JSON
-                jq = {
-                  command = "${pkgs.jq}/bin/jq";
-                  options = [ "." ];
-                  includes = [ "*.json" ];
                 };
               };
               global.excludes = [
@@ -192,17 +171,14 @@
               rumdl-check = {
                 enable = true;
                 entry = "${pkgs.rumdl}/bin/rumdl check --config ${rumdlConfig}";
-                files = "\\.(md|qmd)$";
+                files = "\\.md$";
               };
 
               markdown-formatter = {
                 enable = true;
                 entry = "${markdownFormatterHook}";
-                files = "\\.(md|qmd)$";
+                files = "\\.md$";
               };
-
-              # === Shell ===
-              shellcheck.enable = true;
 
               # === Unified formatter ===
               # Skip in sandbox (treefmt-nix already runs treefmt-check separately)
