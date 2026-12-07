@@ -17,23 +17,6 @@ updates:
     commit-message:
       prefix: "chore(deps)"
 
-  - package-ecosystem: "uv"
-    directory: "/"
-    schedule:
-      interval: "daily"
-    cooldown:
-      default-days: 7
-    groups:
-      uv:
-        patterns:
-          - "*"
-      uv-security:
-        applies-to: security-updates
-        patterns:
-          - "*"
-    commit-message:
-      prefix: "chore(deps)"
-
   - package-ecosystem: "nix"
     directory: "/"
     schedule:

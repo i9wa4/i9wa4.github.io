@@ -2,11 +2,11 @@
 
 Everything comes from redirects/redirects.tsv:
 
-    uv run python bin/redirects.py gen              # rewrite redirects/stubs/ from the TSV
-    uv run python bin/redirects.py check            # fail if redirects/stubs/ differs from the TSV
-    uv run python bin/redirects.py apply _site      # copy the stubs over a built site
+    python3 bin/redirects.py gen              # rewrite redirects/stubs/ from the TSV
+    python3 bin/redirects.py check            # fail if redirects/stubs/ differs from the TSV
+    python3 bin/redirects.py apply _site      # copy the stubs into a site directory
 
-Only the Python standard library is used, so `python3 bin/redirects.py ...` works too.
+Only the Python standard library is used.
 """
 
 import html

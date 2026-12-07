@@ -1,3 +1,0 @@
-# Apply the shared hook only while generating RevealJS decks.
-filters:
-  - ../_includes/mermaid-reveal-refresh.lua
