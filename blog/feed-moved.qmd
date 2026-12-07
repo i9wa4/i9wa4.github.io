@@ -1,0 +1,14 @@
+---
+title: "This feed has moved"
+date: 2026-12-07
+description: "New posts are on https://daikimawatari.formforth.com/ . Subscribe to https://daikimawatari.formforth.com/rss.xml instead."
+---
+
+このフィードは更新を終了しました。新しい記事は
+[https://daikimawatari.formforth.com/](https://daikimawatari.formforth.com/) に公開します。
+購読は [https://daikimawatari.formforth.com/rss.xml](https://daikimawatari.formforth.com/rss.xml) に切り替えてください。
+
+This feed is no longer updated. New posts are published at
+[https://daikimawatari.formforth.com/](https://daikimawatari.formforth.com/).
+Please subscribe to
+[https://daikimawatari.formforth.com/rss.xml](https://daikimawatari.formforth.com/rss.xml) instead.
