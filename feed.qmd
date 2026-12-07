@@ -4,7 +4,6 @@ listing:
   - id: "all"
     contents:
       - "blog/*.qmd"
-      - "en/blog/*.qmd"
       - "zenn/*.qmd"
       - "slides/*.qmd"
     exclude:

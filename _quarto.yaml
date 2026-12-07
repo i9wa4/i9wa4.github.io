@@ -6,7 +6,6 @@ project:
     - "blog/"
     - "resume/index.qmd"
     - "slides/"
-    - "en/blog/"
     - "en/resume/index.qmd"
     - "zenn/*.qmd"
 
