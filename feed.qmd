@@ -4,7 +4,6 @@ listing:
   - id: "all"
     contents:
       - "blog/*.qmd"
-      - "en/blog/*.qmd"
       - "zenn/*.qmd"
       - "slides/*.qmd"
     exclude:
@@ -28,10 +27,7 @@ All public writing and talks in one stream.
 
 Sources:
 
-- [Blog](blog/index.qmd): personal notes, diary, and technical notes.
-- [Blog (EN)](en/blog/index.qmd): English articles.
 - [Zenn](zenn/index.qmd): external-facing technical articles.
-- [Slides](slides/index.qmd): talks and presentation material.
 
 ::: {#all}
 :::
