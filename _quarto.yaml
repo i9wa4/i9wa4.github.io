@@ -9,7 +9,6 @@ project:
     - "en/blog/"
     - "en/resume/index.qmd"
     - "zenn/*.qmd"
-    - "!zenn/raw/"
 
 date-format: iso
 
