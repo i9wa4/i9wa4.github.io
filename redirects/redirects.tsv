@@ -4,6 +4,7 @@
 @origin	https://daikimawatari.formforth.com
 
 # block: Articles (ja and en)
+# Note: English posts at en/blog/<slug>.html intentionally land on /articles/en/<slug>/ (English posts live under /articles/en/ on the new site); the en/blog/ listing page goes to /articles/.
 post-ja	blog/2024-01-01-init.html	/articles/2024-01-01-init/
 post-ja	blog/2024-01-02-jelyll-adjust.html	/articles/2024-01-02-jelyll-adjust/
 post-ja	blog/2024-01-02-vim-plugin-mnh.html	/articles/2024-01-02-vim-plugin-mnh/

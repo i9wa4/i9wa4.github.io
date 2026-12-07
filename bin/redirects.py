@@ -77,7 +77,10 @@ def stub(url: str) -> str:
 def not_found(origin: str, rows: list[tuple[str, str, str]]) -> str:
     """404 page: moved notice, plus a map that sends known old paths to their new page."""
     mapping = {f"/{old}": new for _, old, new in rows}
-    data = json.dumps(mapping, ensure_ascii=False, indent=1, sort_keys=True)
+    # Escape "<" so no path can ever close the <script> element.
+    data = json.dumps(mapping, ensure_ascii=False, indent=1, sort_keys=True).replace(
+        "<", "\\u003c"
+    )
     home = html.escape(origin + "/", quote=True)
     return f"""<!DOCTYPE html>
 <html lang="ja">
