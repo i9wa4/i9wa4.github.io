@@ -1,5 +1,5 @@
 {
-  description = "i9wa4.github.io - Quarto blog";
+  description = "i9wa4.github.io - redirect pages to the new site";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
@@ -62,13 +62,7 @@
           # nix develop
           devShells = {
             default = pkgs.mkShell {
-              packages = [
-                pkgs.noto-fonts-cjk-sans
-                pkgs.uv
-              ];
-              TYPST_FONT_PATHS = "${pkgs.noto-fonts-cjk-sans}/share/fonts/opentype/noto-cjk";
               shellHook = ''
-                uv sync --frozen
                 ${config.pre-commit.installationScript}
                 # Use the shared hooks directory from both root and linked worktrees.
                 (
@@ -99,29 +93,14 @@
             programs = {
               # Nix
               nixfmt.enable = true;
-              # Shell
-              shfmt = {
-                enable = true;
-                indent_size = 2;
-              };
               # Python
               ruff = {
                 enable = true;
                 format = true;
               };
-              # Lua
-              stylua.enable = true;
             };
             settings = {
               formatter = {
-                stylua.options = [
-                  "--column-width=120"
-                  "--line-endings=Unix"
-                  "--indent-type=Spaces"
-                  "--indent-width=2"
-                  "--quote-style=AutoPreferDouble"
-                  "--call-parentheses=Always"
-                ];
                 # Markdown
                 rumdl = {
                   command = "${pkgs.rumdl}/bin/rumdl";
@@ -131,12 +110,6 @@
                     "${rumdlConfig}"
                   ];
                   includes = [ "*.md" ];
-                };
-                # JSON
-                jq = {
-                  command = "${pkgs.jq}/bin/jq";
-                  options = [ "." ];
-                  includes = [ "*.json" ];
                 };
               };
               global.excludes = [
@@ -198,17 +171,14 @@
               rumdl-check = {
                 enable = true;
                 entry = "${pkgs.rumdl}/bin/rumdl check --config ${rumdlConfig}";
-                files = "\\.(md|qmd)$";
+                files = "\\.md$";
               };
 
               markdown-formatter = {
                 enable = true;
                 entry = "${markdownFormatterHook}";
-                files = "\\.(md|qmd)$";
+                files = "\\.md$";
               };
-
-              # === Shell ===
-              shellcheck.enable = true;
 
               # === Unified formatter ===
               # Skip in sandbox (treefmt-nix already runs treefmt-check separately)
@@ -225,22 +195,6 @@
                 enable = true;
                 entry = "${pkgs.ruff}/bin/ruff check --fix";
                 types = [ "python" ];
-              };
-
-              # === Project-specific hooks ===
-              convert-drawio-to-png = {
-                enable = true;
-                entry = "bash .github/scripts/convert-drawio-to-png.sh";
-                files = "assets/.*\\.drawio$";
-                require_serial = true;
-              };
-
-              # NOTE: uv-dependent hooks — local only (skip in CI)
-              update-categories = {
-                enable = true;
-                entry = "bash -c 'if [ -z \"$NIX_BUILD_TOP\" ]; then uv run python bin/update-categories.py auto blog slides; fi'";
-                files = "^(auto|blog|slides)/.*\\.qmd$";
-                pass_filenames = false;
               };
             };
           };
