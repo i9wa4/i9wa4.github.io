@@ -12,15 +12,6 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    markdown-formatter = {
-      url = "github:i9wa4/markdown-formatter";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        flake-parts.follows = "flake-parts";
-        git-hooks.follows = "git-hooks";
-        treefmt-nix.follows = "treefmt-nix";
-      };
-    };
   };
 
   outputs =
@@ -46,17 +37,6 @@
         }:
         let
           ghWorkflowFiles = "^\\.github/workflows/.*\\.(yml|yaml)$";
-          markdownFormatterHook = pkgs.writeShellScript "markdown-formatter-pre-commit" ''
-            if [ -n "$NIX_BUILD_TOP" ]; then
-              exit 0
-            fi
-
-            exec "${inputs.markdown-formatter.packages.${system}.default}/bin/mdfmt" --write "$@"
-          '';
-          rumdlConfig = pkgs.writeText "rumdl.toml" ''
-            [global]
-            disable = ["MD013", "MD024", "MD033", "MD036", "MD046", "MD051", "MD077", "MD078"]
-          '';
         in
         {
           # nix develop
@@ -100,18 +80,6 @@
               };
             };
             settings = {
-              formatter = {
-                # Markdown
-                rumdl = {
-                  command = "${pkgs.rumdl}/bin/rumdl";
-                  options = [
-                    "fmt"
-                    "--config"
-                    "${rumdlConfig}"
-                  ];
-                  includes = [ "*.md" ];
-                };
-              };
               global.excludes = [
                 ".direnv"
                 ".git"
@@ -165,19 +133,6 @@
                 enable = true;
                 entry = "${pkgs.bash}/bin/bash -c '${pkgs.statix}/bin/statix check flake.nix'";
                 pass_filenames = false;
-              };
-
-              # === Markdown linter ===
-              rumdl-check = {
-                enable = true;
-                entry = "${pkgs.rumdl}/bin/rumdl check --config ${rumdlConfig}";
-                files = "\\.md$";
-              };
-
-              markdown-formatter = {
-                enable = true;
-                entry = "${markdownFormatterHook}";
-                files = "\\.md$";
               };
 
               # === Unified formatter ===
