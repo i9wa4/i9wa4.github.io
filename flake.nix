@@ -143,7 +143,6 @@
                 ".direnv"
                 ".git"
                 "*.lock"
-                "zenn/raw/*"
               ];
             };
           };
@@ -237,13 +236,6 @@
               };
 
               # NOTE: uv-dependent hooks — local only (skip in CI)
-              sync-zenn = {
-                enable = true;
-                entry = "bash -c 'if [ -z \"$NIX_BUILD_TOP\" ]; then uv run python bin/sync-zenn.py && uv run python bin/update-categories.py zenn; fi'";
-                files = "^zenn/raw/articles/.*\\.md$";
-                pass_filenames = false;
-              };
-
               update-categories = {
                 enable = true;
                 entry = "bash -c 'if [ -z \"$NIX_BUILD_TOP\" ]; then uv run python bin/update-categories.py auto blog slides; fi'";
