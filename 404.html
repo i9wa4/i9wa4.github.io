@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>404 Page Not Found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: sans-serif; line-height: 1.7; margin: 3rem auto; max-width: 40rem; padding: 0 1rem; }
+</style>
+</head>
+<body>
+<h1>404 Page Not Found</h1>
+<p>このサイトは <a href="https://daikimawatari.formforth.com/">https://daikimawatari.formforth.com/</a> に移転しました。</p>
+<p>This site has moved to <a href="https://daikimawatari.formforth.com/">https://daikimawatari.formforth.com/</a>.
+Slide and resume pages that used to be here redirect to the new site.
+For articles, please open the new site above.</p>
+<noscript><p>JavaScript is off, so old paths cannot be forwarded
+automatically. Please open the new site above.</p></noscript>
+<script>
+(function () {
+  var origin = "https://daikimawatari.formforth.com";
+  var map = {
+ "/en/resume/index.html": "/en/resume/",
+ "/index.html": "/",
+ "/resume/01-okuma.html": "/ja/resume/01-okuma/",
+ "/resume/02-sld.html": "/ja/resume/02-sld/",
+ "/resume/03-cnsh.html": "/ja/resume/03-cnsh/",
+ "/resume/04-hacomono.html": "/ja/resume/04-hacomono/",
+ "/resume/05-genda.html": "/ja/resume/05-genda/",
+ "/resume/07-pivot.html": "/ja/resume/07-pivot/",
+ "/resume/index.html": "/ja/resume/",
+ "/slides/2023-12-16-sapporo.vim.html": "/ja/slides/2023-12-16-sapporo-vim/",
+ "/slides/2024-02-04-sapporo.vim.html": "/ja/slides/2024-02-04-sapporo-vim/",
+ "/slides/2025-05-22-midas-cursor-tips.html": "/ja/slides/2025-05-22-midas-cursor-tips/",
+ "/slides/2025-06-03-self-introduction-1page.html": "/ja/slides/2025-06-03-self-introduction-1page/",
+ "/slides/2025-08-08-midas-ai.html": "/ja/slides/2025-08-08-midas-ai/",
+ "/slides/2025-11-07-tamesare-data-sapporo-opening.html": "/ja/slides/2025-11-07-tamesare-data-sapporo-opening/",
+ "/slides/2025-11-07-tamesare-data-sapporo-uma-chan.html": "/ja/slides/2025-11-07-tamesare-data-sapporo-uma-chan/",
+ "/slides/2026-02-13-databricks-cfp-demo.html": "/en/slides/2026-02-13-databricks-cfp-demo/",
+ "/slides/2026-03-05-multi-agent-orchestration.html": "/ja/slides/2026-03-05-multi-agent-orchestration/",
+ "/slides/2026-03-06-kenro-py.html": "/ja/slides/2026-03-06-kenro-py/",
+ "/slides/2026-05-28-codex-cli-agent-skills.html": "/ja/slides/2026-05-28-codex-cli-agent-skills/",
+ "/slides/2026-06-30-context-design-harness.html": "/ja/slides/2026-06-30-context-design-harness/",
+ "/slides/2026-09-15-claude-code-databricks.html": "/ja/slides/2026-09-15-claude-code-databricks/",
+ "/slides/2026-10-15-terminal-night-3-tmux.html": "/ja/slides/2026-10-15-terminal-night-3-tmux/",
+ "/slides/2026-11-04-entaar-meetup-postman.html": "/ja/slides/2026-11-04-entaar-meetup-postman/"
+};
+  var path = location.pathname.replace(/\/index\.html$/, "/");
+  var bare = path.replace(/\/$/, "");
+  var keys = [
+    path,
+    bare + ".html",
+    bare.replace(/\.(md|pdf)$/, ".html"),
+    bare + "/index.html"
+  ];
+  for (var i = 0; i < keys.length; i++) {
+    if (Object.prototype.hasOwnProperty.call(map, keys[i])) {
+      location.replace(origin + map[keys[i]]);
+      return;
+    }
+  }
+})();
+</script>
+</body>
+</html>
