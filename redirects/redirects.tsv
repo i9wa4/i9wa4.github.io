@@ -24,11 +24,11 @@ slide	slides/2026-10-15-terminal-night-3-tmux.html	/slides/ja/2026-10-15-termina
 slide	slides/2026-11-04-entaar-meetup-postman.html	/slides/ja/2026-11-04-entaar-meetup-postman/
 
 # block: Resume pages: retarget only this block if the resume URLs change
-resume-en	en/resume/index.html	/resume/en/
-resume-sub	resume/01-okuma.html	/resume/ja/01-okuma/
-resume-sub	resume/02-sld.html	/resume/ja/02-sld/
-resume-sub	resume/03-cnsh.html	/resume/ja/03-cnsh/
-resume-sub	resume/04-hacomono.html	/resume/ja/04-hacomono/
-resume-sub	resume/05-genda.html	/resume/ja/05-genda/
-resume-sub	resume/07-pivot.html	/resume/ja/07-pivot/
-resume	resume/index.html	/resume/ja/
+resume-en	en/resume/index.html	/en/resume/
+resume-sub	resume/01-okuma.html	/ja/resume/01-okuma/
+resume-sub	resume/02-sld.html	/ja/resume/02-sld/
+resume-sub	resume/03-cnsh.html	/ja/resume/03-cnsh/
+resume-sub	resume/04-hacomono.html	/ja/resume/04-hacomono/
+resume-sub	resume/05-genda.html	/ja/resume/05-genda/
+resume-sub	resume/07-pivot.html	/ja/resume/07-pivot/
+resume	resume/index.html	/ja/resume/
