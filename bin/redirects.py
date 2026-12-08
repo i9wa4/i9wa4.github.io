@@ -56,10 +56,10 @@ def load(path: Path = TSV) -> tuple[str, list[tuple[str, str, str]]]:
 
 
 def stub(url: str) -> str:
-    """One redirect page: meta refresh 0, canonical, and a visible link."""
+    """One redirect page: meta refresh 0, canonical, and one English line with a link to the target (for a browser that does not follow the refresh)."""
     u = html.escape(url, quote=True)
     return f"""<!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Moved: {u}</title>
@@ -68,7 +68,7 @@ def stub(url: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
-<p>このページは移転しました。 This page has moved to <a href="{u}">{u}</a>.</p>
+<p>This page has moved to <a href="{u}">{u}</a>.</p>
 </body>
 </html>
 """
