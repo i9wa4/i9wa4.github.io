@@ -6,22 +6,22 @@
 # block: Top page
 root	index.html	/
 
-# block: Slide decks (the English deck lives under /slides/en/, the rest under /slides/ja/)
-slide	slides/2023-12-16-sapporo.vim.html	/slides/ja/2023-12-16-sapporo-vim/
-slide	slides/2024-02-04-sapporo.vim.html	/slides/ja/2024-02-04-sapporo-vim/
-slide	slides/2025-05-22-midas-cursor-tips.html	/slides/ja/2025-05-22-midas-cursor-tips/
-slide	slides/2025-06-03-self-introduction-1page.html	/slides/ja/2025-06-03-self-introduction-1page/
-slide	slides/2025-08-08-midas-ai.html	/slides/ja/2025-08-08-midas-ai/
-slide	slides/2025-11-07-tamesare-data-sapporo-opening.html	/slides/ja/2025-11-07-tamesare-data-sapporo-opening/
-slide	slides/2025-11-07-tamesare-data-sapporo-uma-chan.html	/slides/ja/2025-11-07-tamesare-data-sapporo-uma-chan/
-slide	slides/2026-02-13-databricks-cfp-demo.html	/slides/en/2026-02-13-databricks-cfp-demo/
-slide	slides/2026-03-05-multi-agent-orchestration.html	/slides/ja/2026-03-05-multi-agent-orchestration/
-slide	slides/2026-03-06-kenro-py.html	/slides/ja/2026-03-06-kenro-py/
-slide	slides/2026-05-28-codex-cli-agent-skills.html	/slides/ja/2026-05-28-codex-cli-agent-skills/
-slide	slides/2026-06-30-context-design-harness.html	/slides/ja/2026-06-30-context-design-harness/
-slide	slides/2026-09-15-claude-code-databricks.html	/slides/ja/2026-09-15-claude-code-databricks/
-slide	slides/2026-10-15-terminal-night-3-tmux.html	/slides/ja/2026-10-15-terminal-night-3-tmux/
-slide	slides/2026-11-04-entaar-meetup-postman.html	/slides/ja/2026-11-04-entaar-meetup-postman/
+# block: Slide decks (the English deck lives under /en/slides/, the rest under /ja/slides/)
+slide	slides/2023-12-16-sapporo.vim.html	/ja/slides/2023-12-16-sapporo-vim/
+slide	slides/2024-02-04-sapporo.vim.html	/ja/slides/2024-02-04-sapporo-vim/
+slide	slides/2025-05-22-midas-cursor-tips.html	/ja/slides/2025-05-22-midas-cursor-tips/
+slide	slides/2025-06-03-self-introduction-1page.html	/ja/slides/2025-06-03-self-introduction-1page/
+slide	slides/2025-08-08-midas-ai.html	/ja/slides/2025-08-08-midas-ai/
+slide	slides/2025-11-07-tamesare-data-sapporo-opening.html	/ja/slides/2025-11-07-tamesare-data-sapporo-opening/
+slide	slides/2025-11-07-tamesare-data-sapporo-uma-chan.html	/ja/slides/2025-11-07-tamesare-data-sapporo-uma-chan/
+slide	slides/2026-02-13-databricks-cfp-demo.html	/en/slides/2026-02-13-databricks-cfp-demo/
+slide	slides/2026-03-05-multi-agent-orchestration.html	/ja/slides/2026-03-05-multi-agent-orchestration/
+slide	slides/2026-03-06-kenro-py.html	/ja/slides/2026-03-06-kenro-py/
+slide	slides/2026-05-28-codex-cli-agent-skills.html	/ja/slides/2026-05-28-codex-cli-agent-skills/
+slide	slides/2026-06-30-context-design-harness.html	/ja/slides/2026-06-30-context-design-harness/
+slide	slides/2026-09-15-claude-code-databricks.html	/ja/slides/2026-09-15-claude-code-databricks/
+slide	slides/2026-10-15-terminal-night-3-tmux.html	/ja/slides/2026-10-15-terminal-night-3-tmux/
+slide	slides/2026-11-04-entaar-meetup-postman.html	/ja/slides/2026-11-04-entaar-meetup-postman/
 
 # block: Resume pages: retarget only this block if the resume URLs change
 resume-en	en/resume/index.html	/en/resume/
