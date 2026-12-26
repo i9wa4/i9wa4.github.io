@@ -12,6 +12,15 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    markdown-formatter = {
+      url = "github:i9wa4/markdown-formatter";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+        flake-parts.follows = "flake-parts";
+        git-hooks.follows = "git-hooks";
+        treefmt-nix.follows = "treefmt-nix";
+      };
+    };
   };
 
   outputs =
@@ -36,6 +45,14 @@
           ...
         }:
         let
+          rumdlConfig = pkgs.writeText "rumdl.toml" ''
+            disable = ["MD041"]
+
+            [MD013]
+            code-blocks = false
+            headings = false
+            reflow = true
+          '';
           ghWorkflowFiles = "^\\.github/workflows/.*\\.(yml|yaml)$";
         in
         {
@@ -79,6 +96,15 @@
                 format = true;
               };
             };
+            settings.formatter.rumdl = {
+              command = "${pkgs.rumdl}/bin/rumdl";
+              options = [
+                "fmt"
+                "--config"
+                "${rumdlConfig}"
+              ];
+              includes = [ "*.md" ];
+            };
             settings = {
               global.excludes = [
                 ".direnv"
@@ -100,6 +126,17 @@
               check-merge-conflicts.enable = true;
               check-json.enable = true;
               check-yaml.enable = true;
+
+              rumdl-check = {
+                enable = true;
+                entry = "${pkgs.rumdl}/bin/rumdl check --config ${rumdlConfig}";
+                types = [ "markdown" ];
+              };
+              markdown-formatter = {
+                enable = true;
+                entry = "${inputs.markdown-formatter.packages.${system}.default}/bin/mdfmt --write";
+                types = [ "markdown" ];
+              };
 
               # === Secrets detection ===
               gitleaks = {
